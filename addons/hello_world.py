@@ -1,3 +1,2 @@
 print('This is a tes')
-print('This is a test')
-a = 'Variable 1'
+print('Tis is a test')
